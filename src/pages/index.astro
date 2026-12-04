@@ -1,124 +1,292 @@
 ---
-const linkedin = "https://www.linkedin.com/in/thijsdijkman/";
+import SeoLayout from '../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Dijkman.dev",
+    "url": "https://dijkman.dev/",
+    "description": "SEO voor kleine ondernemers: technische SEO, lokale vindbaarheid en Google Search Console.",
+    "founder": {
+      "@type": "Person",
+      "name": "Thijs Dijkman"
+    },
+    "telephone": "+31682059103",
+    "areaServed": [
+      "Weesp",
+      "Amsterdam",
+      "Nederland"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Weesp",
+      "addressCountry": "NL"
+    },
+    "knowsAbout": [
+      "Zoekmachineoptimalisatie",
+      "Lokale SEO",
+      "Google Search Console",
+      "Google Bedrijfsprofiel"
+    ]
+  }
+];
 ---
-
-<html lang="nl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio van Thijs — Software Engineer (Make IT Work) — projecten, homelab en CV."
-    />
-
-    <!-- Favicons -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" href="/favicon.ico" />
-
-    <style>
-      body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
-      .wrap{max-width:980px;margin:0 auto;padding:32px}
-      .hero{padding:28px;border:1px solid #222;border-radius:18px}
-      .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:16px}
-      .card{padding:16px;border:1px solid #333;border-radius:14px}
-      a{color:inherit}
-      .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-      .btn{padding:10px 12px;border:1px solid #333;border-radius:10px;text-decoration:none}
-      .btn-icon{display:inline-flex;align-items:center;gap:8px}
-      .btn-icon svg{width:16px;height:16px;display:block}
-      .muted{opacity:.8}
-      .tag{display:inline-block;padding:4px 8px;border:1px solid #444;border-radius:999px;font-size:12px;margin-right:8px}
-      .footer{margin-top:28px;opacity:.75;font-size:14px}
-      code{background:#111;color:#eee;padding:2px 6px;border-radius:6px}
-      body{background:#0b0b0f;color:#f2f2f7}
-      .hero,.card{background:#101018}
-      .btn:hover{border-color:#777}
-    </style>
-  </head>
-
-  <body>
-    <div class="wrap">
-      <div class="hero">
-        <div class="tag">MakeIT Work</div>
-        <div class="tag">Software Engineer track</div>
-
-        <h1>Portfolio project</h1>
-
-        <p class="muted">
-          Hoi, ik ben Thijs Dijkman en ik richt me op een start als
-          <strong>Software Engineer</strong> via de MakeIT Work opleiding. Deze website draait op mijn
-          eigen Linux Pi server (headless) en laat zien hoe ik <strong>deploy</strong>,
-          <strong>Docker</strong> gebruik en mijn infrastructuur documenteer.
-        </p>
-
-        <div class="callout success" style="color:#39ff14;">
-          🚀 Deployed via GitHub Actions
-        </div>
-
-        <div class="btns">
-          <a class="btn" href="/cv">📄 CV + QR</a>
-
-          <a
-            class="btn btn-icon"
-            href={linkedin}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn profiel van Thijs Dijkman"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path
-                fill="currentColor"
-                d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17.34V10.7H6.13V17.34H8.34M7.24 9.79A1.29 1.29 0 1 0 7.24 7.21A1.29 1.29 0 0 0 7.24 9.79M17.87 17.34V13.7C17.87 11.75 16.83 10.56 15.14 10.56C13.78 10.56 13.17 11.3 12.83 11.82V10.7H10.62V17.34H12.83V13.65C12.83 12.68 13.02 11.75 14.22 11.75C15.41 11.75 15.43 12.86 15.43 13.71V17.34H17.87Z"
-              />
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-
-          <a class="btn" href="/homelab">🛠️ Homelab</a>
-          <a class="btn" href="/services">📦 Services</a>
-          <a class="btn" href="/monitoring">📊 Monitoring</a>
-          <a class="btn" href="/arcade">🕹️ Arcade</a>
-        </div>
+<SeoLayout title={"SEO voor kleine ondernemers in Weesp | Dijkman.dev"} description={"Beter gevonden worden in Google als lokale ondernemer. Thijs Dijkman helpt kleine bedrijven met technische SEO, lokale vindbaarheid en Google Search Console. Eerlijk, praktisch en met inzet van AI."} path="" jsonld={jsonld}>
+<main id="top">
+<section class="band hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1 id="h1">SEO voor kleine ondernemers die gevonden willen worden</h1>
+        <p class="lead">Ik ben Thijs Dijkman, ondernemer in Weesp. Ik heb mijn eigen website en die van twee buren in Google op de kaart gezet. Nu help ik andere kleine bedrijven op dezelfde praktische manier: zonder bureau-jargon en zonder langlopende contracten.</p>
       </div>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Deployed</h3>
-          <p class="muted">Eigen domein, DNS, port-forwarding, reverse proxy, Docker networking.</p>
+      <div>
+        <div class="acts">
+          <a class="btn pri" href="#contact">Vraag een gratis SEO-scan aan</a>
+          <a class="btn sec" href="#cases">Bekijk de voorbeelden</a>
         </div>
-
-        <div class="card">
-          <h3>Secured</h3>
-          <p class="muted">SSH key-only login, UFW (default deny + 80/443), Fail2ban sshd-jail en hardened sshd-config.</p>
-        </div>
-
-        <div class="card">
-          <h3>Built</h3>
-          <p class="muted">Statische site (Astro) en infra als “living documentation”.</p>
-        </div>
+        <ul class="facts">
+          <li>Zelf ondernemer</li>
+          <li>Lokaal in Weesp</li>
+          <li>Open over AI-gebruik</li>
+        </ul>
       </div>
-
-      <p class="footer">
-        Benieuwd naar mijn achtergrond? Scan de QR op <a href="/cv">/cv</a>.<br />
-        Tech: <code>Raspberry Pi</code> + <code>Docker</code> + <code>Nginx Proxy Manager</code> +
-        <code>Let’s Encrypt</code>.
-      </p>
     </div>
 
-    <!-- SiteGPT -->
-    <script is:inline>
-      window.$sitegpt = window.$sitegpt || [];
-      (function () {
-        const d = document;
-        const s = d.createElement("script");
-        s.src = "https://sitegpt.ai/widget/0387ad53-c5cf-4ddc-8446-692aadcac1f5.js";
-        s.async = true;
-        (d.head || d.getElementsByTagName("head")[0]).appendChild(s);
-      })();
-    </script>
-    <!-- /SiteGPT -->
-  </body>
-</html>
+    <div class="sheet" role="figure" aria-label="Zoekresultaten van drie websites die ik heb geoptimaliseerd">
+      <div class="q">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="var(--mag)" stroke-width="2.8" stroke-linecap="round"/></svg>
+        <strong>ondernemers in Weesp</strong>
+        <span>Zo staan ze nu in Google</span>
+      </div>
+      <div class="res">
+        <div class="r">
+          <div class="site"><span class="fav" style="background:#1d1a17">DE</span><div>Dijkman Espresso<small>https://www.dijkmanespresso.nl</small></div></div>
+          <a class="t" href="https://www.dijkmanespresso.nl/" rel="noopener">Dijkman Espresso | machines, tools en service | Weesp</a>
+          <p>Espressomachines, koffiemolens, koffieaccessoires en specialty koffie in Weesp. Met persoonlijk advies en onderhoud vanuit de eigen werkplaats.</p>
+        </div>
+        <div class="r">
+          <div class="site"><span class="fav" style="background:#2b2b2b">S</span><div>Scherpplaats<small>https://www.scherpplaats.nl</small></div></div>
+          <a class="t" href="https://www.scherpplaats.nl/" rel="noopener">Messen slijpen &amp; premium koksmessen in Weesp | Scherpplaats</a>
+          <p>Scherpplaats in Weesp: professioneel messen slijpen, premium Japanse en Europese koksmessen en pannen. Showroom met persoonlijk advies en ophaalservice voor horeca.</p>
+        </div>
+        <div class="r">
+          <div class="site"><span class="fav" style="background:#6a9a2c">F</span><div>Foodjoy<small>https://foodjoy.nl</small></div></div>
+          <a class="t" href="https://foodjoy.nl/" rel="noopener">Voedingsadvies voor organisaties | Foodjoy Weesp</a>
+          <p>Foodjoy in Weesp helpt organisaties met voedingsadvies, educatie en creatieve voedingsconcepten. Ontdek hoe we ideeën rond voeding vertalen naar projecten.</p>
+        </div>
+      </div>
+      <p class="cap">Titels en beschrijvingen zoals ze nu op de drie websites staan. Elk zegt in één regel wat het bedrijf doet en waar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-wie">
+  <div class="wrap split">
+    <div>
+      <h2 id="h-wie">Herken je dit?</h2>
+      <p class="lead" style="margin-top:16px">Je hebt een mooie website, maar klanten vinden je niet. Of ze vinden je concurrent eerst. Vaak ligt dat niet aan je vak, maar aan een paar dingen die Google mist.</p>
+    </div>
+    <div class="pains">
+      <div><b>Je staat niet op je eigen plaatsnaam</b><p>Wie zoekt op jouw dienst plus "Weesp" ziet jou niet, of pas op pagina twee.</p></div>
+      <div><b>Google begrijpt je pagina's niet</b><p>Titels als "Home" of "Welkom" zeggen niets over wat je doet.</p></div>
+      <div><b>Je weet niet wat er gebeurt</b><p>Geen Search Console, dus geen idee waarop mensen je vinden of waar het misgaat.</p></div>
+      <div><b>Een bureau is te duur</b><p>Je zit niet te wachten op een maandabonnement van honderden euro's.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="diensten" aria-labelledby="h-dien">
+  <div class="wrap">
+    <h2 id="h-dien">Wat ik voor je doe</h2>
+    <p class="lead" style="margin-top:14px">Precies wat een kleine onderneming nodig heeft om in Google goed zichtbaar te zijn. Niet meer, niet minder.</p>
+    <div class="svc">
+      <article>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="8" width="36" height="28" rx="4" fill="var(--blue)"/><rect x="9" y="14" width="18" height="3" rx="1.5" fill="#fff"/><rect x="9" y="21" width="26" height="3" rx="1.5" fill="#8fa3d6"/><rect x="9" y="27" width="14" height="3" rx="1.5" fill="var(--mag)"/></svg>
+        <h3><a href="/diensten/technische-seo/">Technische SEO</a></h3>
+        <p>Ik zorg dat Google je site goed kan lezen en indexeren.</p>
+        <ul><li>Snelheid en mobiel</li><li>Sitemap en robots.txt</li><li>Domein, https en redirects</li><li>Gestructureerde data</li></ul>
+      </article>
+      <article>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4c-8 0-14 6-14 14 0 10 14 22 14 22s14-12 14-22c0-8-6-14-14-14z" fill="var(--blue)"/><circle cx="22" cy="18" r="5" fill="var(--mag)"/></svg>
+        <h3><a href="/seo-weesp/">Lokale vindbaarheid</a></h3>
+        <p>Gevonden worden door klanten in je eigen buurt.</p>
+        <ul><li>Google Bedrijfsprofiel</li><li>Plaatsnaam in titels en teksten</li><li>Juiste adres- en openingsgegevens</li><li>Links tussen lokale partners</li></ul>
+      </article>
+      <article>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="4" width="28" height="36" rx="3" fill="var(--blue)"/><rect x="13" y="11" width="18" height="3" rx="1.5" fill="var(--mag)"/><rect x="13" y="18" width="18" height="2.4" rx="1.2" fill="#8fa3d6"/><rect x="13" y="23" width="15" height="2.4" rx="1.2" fill="#8fa3d6"/><rect x="13" y="28" width="17" height="2.4" rx="1.2" fill="#8fa3d6"/></svg>
+        <h3><a href="/diensten/seo-teksten/">Teksten en titels</a></h3>
+        <p>Pagina's die zeggen wat je doet, in de woorden waarop klanten zoeken.</p>
+        <ul><li>Paginatitels en meta-beschrijvingen</li><li>Kopjes en opbouw</li><li>Zoekwoorden uit de praktijk</li><li>Afbeeldingen met alt-tekst</li></ul>
+      </article>
+      <article>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="6" width="36" height="32" rx="4" fill="var(--blue)"/><path d="M9 31l8-9 6 5 12-13" fill="none" stroke="var(--mag)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3><a href="/diensten/google-search-console/">Search Console en meten</a></h3>
+        <p>Inzicht in hoe je gevonden wordt, en wat beter kan.</p>
+        <ul><li>Domein verifiëren via je DNS</li><li>Sitemap indienen</li><li>Fouten en indexering oplossen</li><li>Uitleg zodat je zelf meekijkt</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="werkwijze" aria-labelledby="h-werk">
+  <div class="wrap split">
+    <div>
+      <h2 id="h-werk">Zo werken we samen</h2>
+      <p class="lead" style="margin-top:16px">Kort, duidelijk en met jou erbij. Je weet vooraf wat ik ga doen en wat het kost, en achteraf wat het heeft opgeleverd.</p>
+      <a class="btn pri" href="#contact" style="margin-top:8px">Plan een kennismaking</a>
+    </div>
+    <ol class="steps">
+      <li><h3>Kennismaking en gratis scan</h3><p>We bespreken je bedrijf en je klanten. Ik kijk naar je website, je Google-resultaten en je concurrenten in de buurt.</p></li>
+      <li><h3>Plan van aanpak</h3><p>Je krijgt een overzicht van wat er beter kan, op volgorde van belang, met een vaste prijs.</p></li>
+      <li><h3>Uitvoeren</h3><p>Ik pas je website aan, regel de instellingen bij je hosting- of domeinpartij (bijvoorbeeld Hostnet of TransIP) en koppel Google Search Console. Voor wijzigingen vraag ik altijd eerst jouw akkoord.</p></li>
+      <li><h3>Meten en nazorg</h3><p>Na enkele weken kijken we samen in Search Console wat er veranderd is, en wat de volgende stap is.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band tint" id="cases" aria-labelledby="h-cases">
+  <div class="wrap">
+    <h2 id="h-cases">Voorbeelden uit de praktijk</h2>
+    <p class="lead" style="margin-top:14px">Drie ondernemingen in Weesp, waaronder mijn eigen. Alle drie heb ik geoptimaliseerd, samen met Claude. Klik door en kijk zelf.</p>
+    <div class="cases">
+      <article class="case">
+        <div>
+          <h3>Dijkman Espresso</h3>
+          <p class="tag">Mijn eigen zaak: espressomachines, molens en onderhoud, in de winkel van Scherpplaats</p>
+          <p>Hier ben ik begonnen. Wat ik bij mijn eigen website leerde, pas ik nu toe bij anderen.</p>
+          <div class="snip"><small>dijkmanespresso.nl</small><b>Dijkman Espresso | machines, tools en service | Weesp</b><span>Espressomachines, koffiemolens, koffieaccessoires en specialty koffie in Weesp…</span></div>
+          <p class="more"><a class="btn sec" href="/voorbeelden/dijkman-espresso/">Lees het hele verhaal</a> <a href="https://www.dijkmanespresso.nl/" rel="noopener">dijkmanespresso.nl</a></p>
+        </div>
+        <div>
+          <h4>Wat we deden</h4>
+          <ul>
+            <li>Paginatitels en beschrijvingen met dienst en plaatsnaam</li>
+            <li>Google Search Console ingericht en gekoppeld</li>
+          </ul>
+        </div>
+      </article>
+      <article class="case">
+        <div>
+          <h3>Scherpplaats</h3>
+          <p class="tag">Slijperij, messen- en pannenspecialist met showroom in Weesp</p>
+          <p>Een vakzaak die het moet hebben van mensen die zoeken op "messen slijpen" in de regio.</p>
+          <div class="snip"><small>scherpplaats.nl</small><b>Messen slijpen &amp; premium koksmessen in Weesp | Scherpplaats</b><span>Scherpplaats in Weesp: professioneel messen slijpen, premium Japanse en Europese koksmessen…</span></div>
+          <p class="more"><a class="btn sec" href="/voorbeelden/scherpplaats/">Lees het hele verhaal</a> <a href="https://www.scherpplaats.nl/" rel="noopener">scherpplaats.nl</a></p>
+        </div>
+        <div>
+          <h4>Wat we deden</h4>
+          <ul>
+            <li>Titel en beschrijving rond de belangrijkste zoekterm en Weesp</li>
+            <li>Duidelijke tekst over diensten, met openingstijden en adres</li>
+            <li>Link naar partner Dijkman Espresso</li>
+          </ul>
+        </div>
+      </article>
+      <article class="case">
+        <div>
+          <h3>Foodjoy</h3>
+          <p class="tag">Voedingsadvies, educatie en voedingsprojecten voor organisaties</p>
+          <p>Een zakelijke dienst die gevonden moet worden door werkgevers, gemeenten en initiatieven rond Amsterdam.</p>
+          <div class="snip"><small>foodjoy.nl</small><b>Voedingsadvies voor organisaties | Foodjoy Weesp</b><span>Foodjoy in Weesp helpt organisaties met voedingsadvies, educatie en creatieve voedingsconcepten…</span></div>
+          <p class="more"><a class="btn sec" href="/voorbeelden/foodjoy/">Lees het hele verhaal</a> <a href="https://foodjoy.nl/" rel="noopener">foodjoy.nl</a></p>
+        </div>
+        <div>
+          <h4>Wat we deden</h4>
+          <ul>
+            <li>Duidelijke zoekterm in titel en kop: voedingsadvies voor organisaties</li>
+            <li>Uitgebreidere teksten over aanpak, doelgroep en regio</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band ai" id="claude" aria-labelledby="h-ai">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2 id="h-ai">Eerlijk over mijn werkwijze: ik werk samen met Claude</h2>
+        <p class="lead" style="margin-top:16px">Bij alle drie de voorbeelden heb ik gewerkt met Claude, de AI-assistent van Anthropic. Claude hielp me de websites te analyseren, teksten te schrijven en stap voor stap de juiste instellingen te vinden, bijvoorbeeld bij Hostnet, waar Scherpplaats en Foodjoy draaien, en in Google Search Console.</p>
+        <p class="lead">Daardoor kan ik snel en grondig werken voor een prijs die past bij een klein bedrijf. Ik vind het belangrijk dat je weet hoe het werk tot stand komt.</p>
+      </div>
+      <div class="chat" role="figure" aria-label="Voorbeeld van een gesprek met Claude">
+        <div class="msg me"><small>Thijs</small>Search Console wil dat ik het domein van Scherpplaats verifieer. Het draait bij Hostnet, hoe doe ik dat?</div>
+        <div class="msg cl"><small>Claude</small>Kies in Search Console voor een domeinproperty en kopieer de TXT-record. Voeg die in het Hostnet-controlepaneel toe bij de DNS-instellingen van je domein, met als naam <code>@</code>. Daarna kun je op Verifiëren klikken. Het kan even duren voordat de wijziging zichtbaar is.</div>
+        <div class="msg me"><small>Thijs</small>Gelukt. Kun je nu kijken of de paginatitels de plaatsnaam bevatten?</div>
+        <p style="margin:auto 0 0;font-size:13px;color:#4a5470">Vereenvoudigd voorbeeld van zo'n gesprek.</p>
+      </div>
+    </div>
+    <div class="rules">
+      <div><h3>Ik blijf verantwoordelijk</h3><p>Claude doet voorstellen, ik controleer alles en beslis. Niets gaat live zonder dat ik het heb nagelopen en jij akkoord hebt gegeven.</p></div>
+      <div><h3>Jouw gegevens blijven veilig</h3><p>Wachtwoorden en inloggegevens deel ik nooit met AI. Wijzigingen bij je hostingpartij voer ik zelf uit.</p></div>
+      <div><h3>Teksten in jouw stem</h3><p>AI helpt bij een eerste versie. Daarna maken we de tekst samen echt van jou, met jouw kennis van je vak.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tarieven" aria-labelledby="h-tar">
+  <div class="wrap">
+    <h2 id="h-tar">Tarieven</h2>
+    <p class="lead" style="margin-top:14px">Een vaste prijs om de basis op orde te brengen. Daarna help ik op uurbasis, zonder abonnement.</p>
+    <div class="price">
+      <article>
+        <h3>SEO-scan</h3>
+        <div class="amt">Gratis</div>
+        <ul><li>Korte check van je website en Google-resultaten</li><li>Top 3 verbeterpunten</li><li>Kennismakingsgesprek van 30 minuten</li></ul>
+        <a class="btn sec" href="#contact">Aanvragen</a>
+      </article>
+      <article class="hl">
+        <h3>Basis op orde</h3>
+        <div class="amt">€ 395 <small>eenmalig, incl. btw</small></div>
+        <ul><li>Technische check en verbeteringen</li><li>Titels en beschrijvingen voor je belangrijkste pagina's</li><li>Google Search Console en Bedrijfsprofiel ingericht</li><li>Evaluatie na 6 weken</li></ul>
+        <a class="btn pri" href="#contact">Dit wil ik</a>
+      </article>
+      <article>
+        <h3>Daarna: op uurbasis</h3>
+        <div class="amt">€ 85 <small>per uur, incl. btw</small></div>
+        <ul><li>Nieuwe of verbeterde pagina's</li><li>Periodieke check in Search Console</li><li>Hulp bij een nieuwe website of verhuizing</li><li>Geen abonnement, je betaalt alleen wat we afspreken</li></ul>
+        <a class="btn sec" href="#contact">Meer weten</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="vragen" aria-labelledby="h-faq">
+  <div class="wrap split">
+    <div><h2 id="h-faq">Veelgestelde vragen</h2></div>
+    <div>
+      <details open><summary>Hoe snel zie ik resultaat?</summary><p>Technische verbeteringen en nieuwe titels worden meestal binnen een paar weken door Google opgepikt. Hogere posities bereiken kost vaak enkele maanden. Ik beloof geen eerste plek, want niemand kan dat eerlijk beloven.</p></details>
+      <details><summary>Moet mijn website opnieuw gebouwd worden?</summary><p>Meestal niet. Ik werk met je bestaande website, of die nu op WordPress, een websitebouwer of iets anders draait.</p></details>
+      <details><summary>Waarom werk je met AI?</summary><p>Claude helpt me sneller analyseren en schrijven, en denkt mee bij technische instellingen. Zo kan ik goed werk leveren voor een prijs die bij kleine ondernemers past. Ik controleer alles zelf.</p></details>
+      <details><summary>Heb je toegang nodig tot mijn hosting of Google-account?</summary><p>Soms wel, bijvoorbeeld om een DNS-record toe te voegen. Liever geef je me een eigen gebruiker of doen we het samen. Ik deel je inloggegevens nooit met derden of met AI.</p></details>
+      <details><summary>Werk je alleen in Weesp?</summary><p>Ik werk het liefst met ondernemers in en rond Weesp en Amsterdam, maar online kan ik iedereen in Nederland helpen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="h-con">
+  <div class="wrap split">
+    <div>
+      <h2 id="h-con">Vraag je gratis SEO-scan aan</h2>
+      <p class="lead" style="margin-top:16px">Vertel kort wat je doet en geef je website door. Binnen een paar werkdagen hoor je van me.</p>
+      <ul class="cinfo">
+        <li>E-mail: <a href="mailto:thijs@dijkman.dev">thijs@dijkman.dev</a></li>
+        <li>Telefoon: <a href="tel:+31682059103">06 8205 9103</a></li>
+        <li>Weesp</li>
+      </ul>
+    </div>
+    <form id="f" novalidate>
+      <label for="naam">Naam<input id="naam" name="naam" autocomplete="name" required></label>
+      <label for="mail">E-mailadres<input id="mail" name="mail" type="email" autocomplete="email" required></label>
+      <label for="site">Je website<input id="site" name="site" type="url" placeholder="https://"></label>
+      <label for="vraag">Waar kan ik je mee helpen?<textarea id="vraag" name="vraag" rows="4"></textarea></label>
+      <p class="fine">Ik gebruik je gegevens alleen om je aanvraag te beantwoorden. Lees de <a href="/privacy/">privacyverklaring</a>.</p>
+      <button class="btn" type="submit">Verstuur via je e-mail</button>
+      <p id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+</SeoLayout>

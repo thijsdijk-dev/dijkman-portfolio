@@ -1,0 +1,57 @@
+---
+import SeoLayout from '../../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Teksten en titels",
+        "item": "https://dijkman.dev/diensten/seo-teksten/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "SEO-teksten en paginatitels",
+    "description": "SEO-teksten, paginatitels en meta-beschrijvingen die zeggen wat je doet, in de woorden waarop klanten zoeken. Met hulp van AI, in jouw eigen stem.",
+    "url": "https://dijkman.dev/diensten/seo-teksten/",
+    "areaServed": [
+      "Weesp",
+      "Amsterdam",
+      "Nederland"
+    ],
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Dijkman.dev",
+      "url": "https://dijkman.dev/"
+    }
+  }
+];
+---
+<SeoLayout title={"SEO-teksten en paginatitels | Dijkman.dev"} description={"SEO-teksten, paginatitels en meta-beschrijvingen die zeggen wat je doet, in de woorden waarop klanten zoeken. Met hulp van AI, in jouw eigen stem."} path="diensten/seo-teksten/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/#diensten">Diensten</a><span aria-hidden="true">›</span><a href="/diensten/seo-teksten/">Teksten en titels</a></nav><h1>Teksten en titels die zeggen wat je doet</h1><p class="lead">De titel en beschrijving van je pagina zijn het eerste wat iemand in Google van je ziet. Met een paar goede zinnen maak je het verschil tussen overgeslagen worden en een klik.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Waarom teksten zo belangrijk zijn</h2>
+<p>Google laat bij elk zoekresultaat een titel en een korte beschrijving zien. Staat daar "Home" of "Welkom op onze website", dan weet niemand of je iets te bieden hebt. Staat daar "Messen slijpen &amp; premium koksmessen in Weesp | Scherpplaats", dan weet de zoeker meteen dat hij goed zit. Zo staat Scherpplaats nu in Google.</p>
+<h2>Wat ik voor je schrijf of verbeter</h2>
+<ul class="check">
+<li><strong>Paginatitels</strong>: kort, met je belangrijkste dienst en plaatsnaam.</li>
+<li><strong>Meta-beschrijvingen</strong>: één of twee zinnen die uitnodigen om te klikken.</li>
+<li><strong>Kopjes en opbouw</strong>: een logische volgorde, zodat bezoekers en Google snel zien waar de pagina over gaat.</li>
+<li><strong>Diensten- en overpagina's</strong>: duidelijke teksten over wat je doet, voor wie en waar.</li>
+<li><strong>Alt-teksten bij afbeeldingen</strong>: beter voor Google en voor mensen met een schermlezer.</li>
+</ul>
+<h2>Hoe ik werk</h2>
+<p>Eerst zoek ik uit op welke woorden jouw klanten echt zoeken. Daarna maak ik met hulp van Claude, een AI-assistent, een eerste versie. Die lees ik kritisch na en bespreek ik met jou, want jij kent je vak het best. Het resultaat zijn teksten die goed vindbaar zijn en klinken als jij. <a href="/#claude">Lees meer over hoe ik AI gebruik.</a></p></div><aside class="aside"><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere diensten</h3><ul><li><a href="/diensten/technische-seo/">Technische SEO</a></li><li><a href="/seo-weesp/">Lokale SEO in Weesp</a></li><li><a href="/diensten/google-search-console/">Google Search Console</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>

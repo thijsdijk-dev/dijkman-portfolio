@@ -1,0 +1,39 @@
+---
+import SeoLayout from '../../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Foodjoy",
+        "item": "https://dijkman.dev/voorbeelden/foodjoy/"
+      }
+    ]
+  }
+];
+---
+<SeoLayout title={"Voorbeeld: SEO voor Foodjoy in Weesp | Dijkman.dev"} description={"Hoe Foodjoy, voedingsadvies voor organisaties uit Weesp, beter vindbaar werd voor werkgevers en gemeenten in de regio Amsterdam."} path="voorbeelden/foodjoy/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/#cases">Voorbeelden</a><span aria-hidden="true">›</span><a href="/voorbeelden/foodjoy/">Foodjoy</a></nav><h1>Foodjoy: voedingsadvies dat organisaties kunnen vinden</h1><p class="lead">Foodjoy uit Weesp geeft voedingsadvies, educatie en begeleiding aan organisaties, zoals werkgevers en gemeenten in en rond Amsterdam. Dat is een zakelijke doelgroep die op andere woorden zoekt dan consumenten.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Wat we deden</h2>
+<ul class="check">
+<li>Eén duidelijke zoekterm gekozen en die in titel en hoofdkop gezet: "Voedingsadvies voor organisaties".</li>
+<li>Een beschrijving die zegt voor wie Foodjoy werkt en wat het doet.</li>
+<li>Uitgebreidere teksten over de aanpak, de doelgroep en de regio Weesp en Amsterdam.</li>
+<li>Verwijzingen naar diensten en portfolio, zodat bezoekers en Google verder kunnen klikken.</li>
+<li>Google Search Console gekoppeld via de DNS-instellingen bij Hostnet.</li>
+</ul>
+<h2>De rol van Claude</h2>
+<p>Ook hier werkte ik samen met Claude: bij het kiezen van de zoektermen, het herschrijven van de teksten en het instellen van Search Console bij Hostnet. De inhoud is getoetst aan wat Foodjoy echt doet.</p></div><aside class="aside"><div class="box"><h3>Foodjoy</h3><dl><dt>Branche</dt><dd>Voedingsadvies</dd><dt>Plaats</dt><dd>Weesp</dd><dt>Website</dt><dd><a href="https://foodjoy.nl/" rel="noopener">foodjoy.nl</a></dd></dl></div>
+<div class="box"><h3>Zo staat het in Google</h3><div class="snip"><small>foodjoy.nl</small><b>Voedingsadvies voor organisaties | Foodjoy Weesp</b><span>Foodjoy in Weesp helpt organisaties met voedingsadvies, educatie en creatieve voedingsconcepten…</span></div></div><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere voorbeelden</h3><ul><li><a href="/voorbeelden/dijkman-espresso/">Dijkman Espresso</a></li><li><a href="/voorbeelden/scherpplaats/">Scherpplaats</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>

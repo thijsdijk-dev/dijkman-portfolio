@@ -83,3 +83,9 @@ LOG_FILE=/home/pi/backup.log USB_MOUNT=/mnt/usb16 npm run backup:install-cron
 ## Opmerking
 
 Als `dist` of `docker-compose.yml` (nog) niet bestaan, slaat het backupscript die onderdelen over en gaat het gewoon verder.
+
+## SEO-dienstsite
+
+De homepage en de pagina's onder `/diensten/`, `/seo-weesp/`, `/voorbeelden/` en `/privacy/` vormen de SEO-dienstsite.
+Ze gebruiken `src/layouts/SeoLayout.astro` en de stylesheet `public/seo.css`. `public/sitemap.xml` en `public/robots.txt` horen erbij;
+voeg een nieuwe pagina ook toe aan de sitemap. Gele "Aanvullen"-markeringen (`class="hold"`) moeten nog worden ingevuld.

@@ -1,0 +1,65 @@
+---
+import SeoLayout from '../../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Technische SEO",
+        "item": "https://dijkman.dev/diensten/technische-seo/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Technische SEO",
+    "description": "Technische SEO voor kleine bedrijven: zorg dat Google je website goed kan lezen. Snelheid, mobiel, https, sitemap en gestructureerde data, voor een vaste prijs.",
+    "url": "https://dijkman.dev/diensten/technische-seo/",
+    "areaServed": [
+      "Weesp",
+      "Amsterdam",
+      "Nederland"
+    ],
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Dijkman.dev",
+      "url": "https://dijkman.dev/"
+    }
+  }
+];
+---
+<SeoLayout title={"Technische SEO voor kleine bedrijven | Dijkman.dev"} description={"Technische SEO voor kleine bedrijven: zorg dat Google je website goed kan lezen. Snelheid, mobiel, https, sitemap en gestructureerde data, voor een vaste prijs."} path="diensten/technische-seo/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/#diensten">Diensten</a><span aria-hidden="true">›</span><a href="/diensten/technische-seo/">Technische SEO</a></nav><h1>Technische SEO: zorg dat Google je website goed kan lezen</h1><p class="lead">Een mooie website is niet genoeg. Als Google je pagina's niet goed kan vinden, lezen of laden, kom je simpelweg niet in beeld. Ik zet de basis voor je op orde.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Wat is technische SEO?</h2>
+<p>Technische SEO gaat over alles wat bezoekers niet direct zien, maar Google wel. Kan Google al je pagina's vinden? Laadt je site snel op een telefoon? Gaat iedereen naar dezelfde versie van je domein, met of zonder www? Kleine fouten op dit vlak zorgen ervoor dat goede pagina's toch niet in de zoekresultaten verschijnen.</p>
+<h2>Wat ik controleer en verbeter</h2>
+<ul class="check">
+<li><strong>Indexering</strong>: welke pagina's staan in Google en welke niet, en waarom.</li>
+<li><strong>Sitemap en robots.txt</strong>: een duidelijke kaart van je site voor zoekmachines.</li>
+<li><strong>Domein en https</strong>: één vaste versie van je domein, een geldig certificaat en nette doorverwijzingen.</li>
+<li><strong>Snelheid en mobiel</strong>: grote afbeeldingen, trage onderdelen en de weergave op een telefoon.</li>
+<li><strong>Gestructureerde data</strong>: extra informatie over je bedrijf, zoals adres, openingstijden en diensten, in een vorm die Google begrijpt.</li>
+<li><strong>Kapotte links en foutpagina's</strong>: links die nergens naartoe gaan, en oude adressen die moeten doorverwijzen.</li>
+</ul>
+<h2>Werkt dit met mijn website?</h2>
+<p>Ja, in de meeste gevallen. Ik werk met je bestaande website, of die nu draait op WordPress, een websitebouwer zoals die van je hostingpartij, of zelfgebouwde HTML. Instellingen bij je hosting- of domeinpartij, zoals Hostnet of TransIP, pas ik samen met jou aan.</p>
+<h2>Wat je krijgt</h2>
+<ol>
+<li>Een overzicht van wat er technisch misgaat, in gewone taal.</li>
+<li>De verbeteringen zelf, na jouw akkoord.</li>
+<li>Een controle in Google Search Console dat Google de wijzigingen heeft opgepikt.</li>
+</ol>
+<p>Technische SEO is onderdeel van het pakket <a href="/#tarieven">Basis op orde</a>.</p></div><aside class="aside"><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere diensten</h3><ul><li><a href="/seo-weesp/">Lokale SEO in Weesp</a></li><li><a href="/diensten/seo-teksten/">Teksten en paginatitels</a></li><li><a href="/diensten/google-search-console/">Google Search Console</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>

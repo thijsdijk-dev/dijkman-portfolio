@@ -1,0 +1,64 @@
+---
+import SeoLayout from '../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "SEO in Weesp",
+        "item": "https://dijkman.dev/seo-weesp/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Lokale SEO in Weesp",
+    "description": "SEO in Weesp en omgeving: lokaal beter gevonden worden in Google. Google Bedrijfsprofiel, plaatsnaam in je teksten en links tussen lokale ondernemers.",
+    "url": "https://dijkman.dev/seo-weesp/",
+    "areaServed": [
+      "Weesp",
+      "Amsterdam",
+      "Nederland"
+    ],
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Dijkman.dev",
+      "url": "https://dijkman.dev/"
+    }
+  }
+];
+---
+<SeoLayout title={"SEO in Weesp: lokaal beter gevonden worden | Dijkman.dev"} description={"SEO in Weesp en omgeving: lokaal beter gevonden worden in Google. Google Bedrijfsprofiel, plaatsnaam in je teksten en links tussen lokale ondernemers."} path="seo-weesp/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/seo-weesp/">SEO in Weesp</a></nav><h1>SEO in Weesp: gevonden worden door klanten in je eigen buurt</h1><p class="lead">Ik ben zelf ondernemer in Weesp. Ik weet hoe belangrijk het is dat mensen uit de buurt je vinden als ze zoeken op wat jij doet. Daar help ik andere lokale ondernemers mee.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Waarom lokale SEO?</h2>
+<p>Veel klanten van een klein bedrijf zoeken met een plaatsnaam erbij: "messen slijpen Weesp", "espressomachine reparatie Weesp" of "voedingsadvies Amsterdam". Of ze zoeken op hun telefoon en Google toont automatisch bedrijven in de buurt. Als je website en je bedrijfsprofiel niet duidelijk maken waar je zit en wat je doet, verschijnt je concurrent in plaats van jou.</p>
+<h2>Wat ik voor je regel</h2>
+<ul class="check">
+<li><strong>Google Bedrijfsprofiel</strong>: aanmaken of verbeteren, met de juiste categorie, openingstijden, foto's en diensten.</li>
+<li><strong>Plaatsnaam op de juiste plekken</strong>: in je paginatitels, beschrijvingen en kopjes, zonder dat het geforceerd leest.</li>
+<li><strong>Kloppende gegevens overal</strong>: naam, adres en telefoonnummer op je website, je bedrijfsprofiel en in lokale overzichten.</li>
+<li><strong>Lokale links</strong>: verwijzingen van en naar andere ondernemers, verenigingen en lokale websites.</li>
+<li><strong>Reviews</strong>: een eenvoudige manier om tevreden klanten om een review te vragen.</li>
+</ul>
+<h2>Voorbeelden uit Weesp</h2>
+<p>Dijkman Espresso, Scherpplaats en Foodjoy zitten allemaal aan de Achtergracht in Weesp. Bij alle drie staat de plaatsnaam nu in de titel die Google laat zien, en Scherpplaats en Dijkman Espresso verwijzen naar elkaar. Lees hoe dat ging:</p>
+<ul>
+<li><a href="/voorbeelden/dijkman-espresso/">Dijkman Espresso</a></li>
+<li><a href="/voorbeelden/scherpplaats/">Scherpplaats</a></li>
+<li><a href="/voorbeelden/foodjoy/">Foodjoy</a></li>
+</ul>
+<h2>Ook buiten Weesp</h2>
+<p>Ik werk het liefst met ondernemers in Weesp, Amsterdam, Diemen, Muiden en de rest van de regio. Dan kunnen we gewoon even langs elkaar. Maar online kan ik iedereen in Nederland helpen.</p></div><aside class="aside"><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere diensten</h3><ul><li><a href="/diensten/technische-seo/">Technische SEO</a></li><li><a href="/diensten/seo-teksten/">Teksten en paginatitels</a></li><li><a href="/diensten/google-search-console/">Google Search Console</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>

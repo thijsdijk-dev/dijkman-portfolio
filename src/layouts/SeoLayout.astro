@@ -1,0 +1,64 @@
+---
+// Gedeelde layout voor de SEO-site van dijkman.dev.
+// Gegenereerd vanuit build.py (--astro); de menulinks staan in NAV daar.
+interface Props {
+  title: string;
+  description: string;
+  path: string; // bijv. "" of "voorbeelden/foodjoy/"
+  jsonld?: object[];
+}
+const { title, description, path, jsonld = [] } = Astro.props;
+const url = `https://dijkman.dev/${path}`;
+const year = new Date().getFullYear();
+---
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={url}>
+<meta property="og:type" content="website">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={url}>
+<meta property="og:locale" content="nl_NL">
+{jsonld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/seo.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="/">dijkman<b>.</b>dev</a>
+    <nav aria-label="Hoofdmenu"><a href="/#diensten">Diensten</a><a href="/#werkwijze">Werkwijze</a><a href="/#cases">Voorbeelden</a><a href="/#claude">Werken met AI</a><a href="/#tarieven">Tarieven</a><a href="/#vragen">Vragen</a></nav>
+    <a class="btn pri" href="/#contact">Gratis scan</a>
+  </div>
+</header>
+<slot />
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© {year} Dijkman.dev · Thijs Dijkman · Weesp</span>
+    <span><a href="/seo-weesp/">SEO in Weesp</a> · <a href="/privacy/">Privacyverklaring</a> · <a href="https://www.linkedin.com/in/thijsdijkman/" rel="noopener">LinkedIn</a></span>
+    <span>Ook van mij: <a href="https://www.dijkmanespresso.nl/" rel="noopener">Dijkman Espresso</a></span>
+  </div>
+</footer>
+<script is:inline>
+{
+  const f=document.getElementById('f'),ok=document.getElementById('ok');
+  if(f)f.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!f.naam.value.trim()||!f.mail.value.includes('@')){ok.textContent='Vul je naam en een geldig e-mailadres in.';return}
+    const b='Naam: '+f.naam.value+'\nE-mail: '+f.mail.value+'\nWebsite: '+f.site.value+'\n\n'+f.vraag.value;location.href='mailto:thijs@dijkman.dev?subject='+encodeURIComponent('Aanvraag gratis SEO-scan')+'&body='+encodeURIComponent(b);ok.textContent='Je e-mailprogramma opent met je aanvraag. Opent er niets? Mail dan naar thijs@dijkman.dev.';
+  });
+}
+</script>
+</body>
+</html>
