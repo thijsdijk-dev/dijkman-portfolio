@@ -33,6 +33,7 @@ jobs:
           source: "dist/**"
           target: "/home/naruto/dijkman-portfolio/dist"
           strip_components: 1
+          rm: true
 
       - name: Reload portfolio service and validate upstream
         uses: appleboy/ssh-action@v1.2.0
@@ -44,6 +45,20 @@ jobs:
             set -e
             APP_DIR="/home/naruto/dijkman-portfolio"
             COMPOSE_FILE="$APP_DIR/docker-compose.yml"
+            # De container "portfolio" serveert deze map (bind mount, read-only).
+            WEB_ROOT="/mnt/usb2/home-data/dijkman-portfolio"
+
+            # Kopieer de nieuwe build naar de map die nginx serveert.
+            test -f "$APP_DIR/dist/index.html"
+            mkdir -p "$APP_DIR/backups"
+            tar -czf "$APP_DIR/backups/webroot-$(date +%Y%m%d-%H%M%S).tar.gz" -C "$WEB_ROOT" .
+            ls -1t "$APP_DIR"/backups/webroot-*.tar.gz | tail -n +6 | xargs -r rm --
+            if command -v rsync >/dev/null 2>&1; then
+              rsync -a --delete "$APP_DIR/dist/" "$WEB_ROOT/"
+            else
+              find "$WEB_ROOT" -mindepth 1 -delete
+              cp -a "$APP_DIR/dist/." "$WEB_ROOT/"
+            fi
 
             if [ -f "$COMPOSE_FILE" ]; then
               cd "$APP_DIR"
@@ -62,6 +77,8 @@ jobs:
             sleep 3
 
             docker exec portfolio sh -lc 'nginx -t'
+            # Controleer dat de container de nieuwe build serveert.
+            test "$(md5sum < "$APP_DIR/dist/index.html")" = "$(docker exec portfolio sh -lc 'md5sum < /usr/share/nginx/html/index.html')"
 
             if docker ps --format '{{.Names}}' | grep -q '^npm$'; then
               if docker exec npm sh -lc 'command -v wget >/dev/null 2>&1'; then
