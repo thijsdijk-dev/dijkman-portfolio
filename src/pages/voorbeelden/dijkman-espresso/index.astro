@@ -1,0 +1,44 @@
+---
+import SeoLayout from '../../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Dijkman Espresso",
+        "item": "https://dijkman.dev/voorbeelden/dijkman-espresso/"
+      }
+    ]
+  }
+];
+---
+<SeoLayout title={"Voorbeeld: SEO voor Dijkman Espresso in Weesp | Dijkman.dev"} description={"Hoe ik de website van mijn eigen zaak Dijkman Espresso beter vindbaar maakte in Google, samen met Claude. Wat ik deed en wat het opleverde."} path="voorbeelden/dijkman-espresso/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/#cases">Voorbeelden</a><span aria-hidden="true">›</span><a href="/voorbeelden/dijkman-espresso/">Dijkman Espresso</a></nav><h1>Dijkman Espresso: waar het begon</h1><p class="lead">Dijkman Espresso is mijn eigen zaak: espressomachines, koffiemolens, accessoires en onderhoud vanuit een werkplaats in de winkel van Scherpplaats in Weesp. Hier leerde ik wat SEO voor een klein bedrijf kan doen.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>De uitgangssituatie</h2>
+<p><span class="hold">Aanvullen: hoe stond de site er vóór de optimalisatie voor? Bijvoorbeeld: niet gevonden op "espressomachine Weesp", geen Search Console.</span></p>
+<h2>Wat ik deed</h2>
+<ul class="check">
+<li>Een paginatitel en beschrijving die zeggen wat ik verkoop en waar: "Dijkman Espresso | machines, tools en service | Weesp".</li>
+<li>Google Search Console ingericht en gekoppeld.</li>
+<li>Duidelijke pagina's voor espressomachines, koffiemolens, accessoires en onderhoud.</li>
+<li>Een wederzijdse link met Scherpplaats, waar mijn showroom zit.</li>
+<li><span class="hold">Aanvullen: overige aanpassingen</span></li>
+</ul>
+<h2>De rol van Claude</h2>
+<p>Ik deed dit samen met Claude, de AI-assistent van Anthropic. Claude hielp bij het analyseren van de site, het schrijven van titels en teksten en het vinden van de juiste instellingen. Ik controleerde alles en voerde de wijzigingen zelf door.</p>
+<h2>Resultaat</h2>
+<div class="kpis"><div><strong><span class="hold">…</span></strong>vertoningen per maand</div><div><strong><span class="hold">…</span></strong>klikken per maand</div><div><strong><span class="hold">…</span></strong>gemiddelde positie</div></div>
+<p><span class="hold">Aanvullen: periode en bron, bijvoorbeeld "Google Search Console, sept. tot nov. 2026, vergeleken met de drie maanden ervoor".</span></p></div><aside class="aside"><div class="box"><h3>Dijkman Espresso</h3><dl><dt>Branche</dt><dd>Koffie en espresso</dd><dt>Plaats</dt><dd>Weesp</dd><dt>Website</dt><dd><a href="https://www.dijkmanespresso.nl/" rel="noopener">dijkmanespresso.nl</a></dd></dl></div>
+<div class="box"><h3>Zo staat het in Google</h3><div class="snip"><small>dijkmanespresso.nl</small><b>Dijkman Espresso | machines, tools en service | Weesp</b><span>Espressomachines, koffiemolens, koffieaccessoires en specialty koffie in Weesp…</span></div></div><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere voorbeelden</h3><ul><li><a href="/voorbeelden/scherpplaats/">Scherpplaats</a></li><li><a href="/voorbeelden/foodjoy/">Foodjoy</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>

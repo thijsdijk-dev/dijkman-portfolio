@@ -1,0 +1,59 @@
+---
+import SeoLayout from '../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacyverklaring",
+        "item": "https://dijkman.dev/privacy/"
+      }
+    ]
+  }
+];
+---
+<SeoLayout title={"Privacyverklaring | Dijkman.dev"} description={"Hoe Dijkman.dev omgaat met je persoonsgegevens: welke gegevens, waarom, hoe lang en wat je rechten zijn."} path="privacy/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/privacy/">Privacyverklaring</a></nav><h1>Privacyverklaring</h1><p class="lead">Dijkman.dev gaat zorgvuldig om met je persoonsgegevens. Hier lees je welke gegevens ik verwerk, waarom en wat je rechten zijn. Laatst bijgewerkt: <span class="hold">Aanvullen: datum</span>.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Wie ben ik</h2>
+<p>Dijkman.dev is een dienst van Thijs Dijkman, gevestigd in Weesp.<br>
+KvK-nummer: <span class="hold">Aanvullen</span><br>
+E-mail: <span class="hold">Aanvullen</span></p>
+<h2>Welke gegevens ik verwerk</h2>
+<p>Als je het contactformulier invult of me mailt, verwerk ik:</p>
+<ul><li>je naam;</li><li>je e-mailadres;</li><li>het adres van je website;</li><li>wat je in je bericht schrijft.</li></ul>
+<p>Word je klant, dan verwerk ik daarnaast de gegevens die nodig zijn voor de opdracht en de facturatie, zoals je bedrijfsnaam, adres en eventueel een tijdelijke toegang tot je website, hosting of Google-account.</p>
+<h2>Waarom ik deze gegevens verwerk</h2>
+<ul>
+<li>Om je aanvraag te beantwoorden en je gratis scan te maken. Grondslag: je toestemming en mijn gerechtvaardigd belang om op je vraag te reageren.</li>
+<li>Om de opdracht uit te voeren. Grondslag: uitvoering van de overeenkomst.</li>
+<li>Om facturen te maken en mijn administratie bij te houden. Grondslag: wettelijke verplichting.</li>
+</ul>
+<h2>Gebruik van AI</h2>
+<p>Ik gebruik Claude, een AI-assistent van Anthropic, bij het analyseren van websites en het schrijven van teksten. Daarbij gebruik ik openbare informatie, zoals de inhoud van je website. Je naam, e-mailadres, wachtwoorden en andere inloggegevens voer ik niet in bij AI-diensten.</p>
+<h2>Hoe lang ik gegevens bewaar</h2>
+<ul>
+<li>Aanvragen die niet tot een opdracht leiden: maximaal <span class="hold">Aanvullen, bijv. 12 maanden</span>.</li>
+<li>Gegevens van klanten: zolang de samenwerking loopt, en daarna zolang nodig voor de administratie. Facturen bewaar ik 7 jaar, zoals de wet voorschrijft.</li>
+<li>Tijdelijke toegang tot je systemen: die laat ik intrekken zodra de opdracht klaar is.</li>
+</ul>
+<h2>Delen met anderen</h2>
+<p>Ik verkoop je gegevens nooit. Ik deel ze alleen met partijen die nodig zijn om mijn werk te doen, zoals mijn e-mail- en hostingprovider <span class="hold">Aanvullen: welke</span> en <span class="hold">Aanvullen: boekhoudpakket of boekhouder</span>. Met die partijen zijn afspraken gemaakt over de beveiliging van je gegevens.</p>
+<h2>Cookies en externe diensten</h2>
+<p>Deze website gebruikt geen tracking- of advertentiecookies. De lettertypen worden geladen via Google Fonts. Daarbij ontvangt Google je IP-adres. <span class="hold">Aanvullen of aanpassen als je analytics toevoegt, of de lettertypen zelf host.</span></p>
+<h2>Beveiliging</h2>
+<p>De website gebruikt een beveiligde verbinding (https). Inloggegevens die ik van klanten krijg bewaar ik in een wachtwoordmanager en nooit in e-mail of chat.</p>
+<h2>Je rechten</h2>
+<p>Je hebt het recht om je gegevens in te zien, te laten corrigeren of te laten verwijderen. Je kunt ook bezwaar maken tegen het gebruik ervan of je gegevens laten overdragen. Stuur daarvoor een e-mail naar <span class="hold">Aanvullen: e-mailadres</span>. Ik reageer binnen vier weken.</p>
+<p>Ben je niet tevreden over hoe ik met je gegevens omga? Dan kun je een klacht indienen bij de <a href="https://autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p></div><aside class="aside"><div class="box"><h3>Vragen over privacy?</h3><p style="font-size:16px;margin:0">Mail naar <span class="hold">Aanvullen: e-mailadres</span>.</p></div></aside></div></section>
+</main>
+</SeoLayout>

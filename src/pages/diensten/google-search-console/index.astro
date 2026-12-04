@@ -1,0 +1,63 @@
+---
+import SeoLayout from '../../../layouts/SeoLayout.astro';
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dijkman.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Google Search Console",
+        "item": "https://dijkman.dev/diensten/google-search-console/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Google Search Console instellen",
+    "description": "Google Search Console laten instellen: domein verifiëren via je DNS bij Hostnet of TransIP, sitemap indienen en zien waarop klanten je vinden.",
+    "url": "https://dijkman.dev/diensten/google-search-console/",
+    "areaServed": [
+      "Weesp",
+      "Amsterdam",
+      "Nederland"
+    ],
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Dijkman.dev",
+      "url": "https://dijkman.dev/"
+    }
+  }
+];
+---
+<SeoLayout title={"Google Search Console instellen | Dijkman.dev"} description={"Google Search Console laten instellen: domein verifiëren via je DNS bij Hostnet of TransIP, sitemap indienen en zien waarop klanten je vinden."} path="diensten/google-search-console/" jsonld={jsonld}>
+<main id="top">
+<section class="band phead"><div class="wrap"><nav class="crumbs" aria-label="Kruimelpad"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/#diensten">Diensten</a><span aria-hidden="true">›</span><a href="/diensten/google-search-console/">Google Search Console</a></nav><h1>Google Search Console: zien hoe klanten je vinden</h1><p class="lead">Search Console is het gratis dashboard van Google voor je website. Het laat zien waarop mensen zoeken voordat ze bij jou uitkomen, en waar Google problemen ziet. Ik richt het voor je in en leer je erin kijken.</p></div></section>
+<section class="band"><div class="wrap page"><div class="prose"><h2>Wat Search Console je vertelt</h2>
+<ul class="check">
+<li>Op welke zoekwoorden je in Google verschijnt.</li>
+<li>Hoe vaak je getoond wordt (vertoningen) en hoe vaak er geklikt wordt.</li>
+<li>Je gemiddelde positie per zoekwoord en per pagina.</li>
+<li>Welke pagina's Google niet kan of wil opnemen, en waarom.</li>
+<li>Problemen met mobiel gebruik en snelheid.</li>
+</ul>
+<h2>Wat ik voor je inricht</h2>
+<ol>
+<li><strong>Domein verifiëren</strong>: ik voeg een TXT-record toe in de DNS-instellingen bij je domeinpartij, bijvoorbeeld Hostnet of TransIP. Zo is je hele domein in één keer gekoppeld.</li>
+<li><strong>Sitemap indienen</strong>: zodat Google al je pagina's kent.</li>
+<li><strong>Eerste controle</strong>: welke pagina's staan in Google, en welke fouten moeten worden opgelost.</li>
+<li><strong>Toegang voor jou</strong>: Search Console blijft van jou. Ik krijg alleen toegang zolang we samenwerken.</li>
+<li><strong>Uitleg</strong>: een korte sessie waarin ik laat zien waar je op moet letten.</li>
+</ol>
+<h2>Zo heb ik het zelf geleerd</h2>
+<p>Bij Scherpplaats en Foodjoy, die bij Hostnet draaien, heb ik Search Console samen met Claude stap voor stap ingericht. Claude legde uit waar de DNS-instellingen zaten en wat er in het record moest. Ik voerde het zelf uit en controleerde het resultaat. Die ervaring gebruik ik nu voor andere ondernemers.</p></div><aside class="aside"><div class="box cta"><h3>Gratis SEO-scan</h3><p>Ik kijk naar je website en je Google-resultaten en geef je de drie belangrijkste verbeterpunten. Vrijblijvend.</p><a class="btn" href="/#contact">Scan aanvragen</a></div><div class="box"><h3>Andere diensten</h3><ul><li><a href="/diensten/technische-seo/">Technische SEO</a></li><li><a href="/seo-weesp/">Lokale SEO in Weesp</a></li><li><a href="/diensten/seo-teksten/">Teksten en paginatitels</a></li></ul></div></aside></div></section>
+</main>
+</SeoLayout>
