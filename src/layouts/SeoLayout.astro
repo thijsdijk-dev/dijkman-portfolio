@@ -57,7 +57,7 @@ const year = new Date().getFullYear();
   if(f)f.addEventListener('submit',e=>{
     e.preventDefault();
     if(!f.naam.value.trim()||!f.mail.value.includes('@')){ok.textContent='Vul je naam en een geldig e-mailadres in.';return}
-    ok.textContent='Het formulier wordt nog gekoppeld. Mail me in de tussentijd gerust direct.';
+    const b='Naam: '+f.naam.value+'\nE-mail: '+f.mail.value+'\nWebsite: '+f.site.value+'\n\n'+f.vraag.value;location.href='mailto:thijs@dijkman.dev?subject='+encodeURIComponent('Aanvraag gratis SEO-scan')+'&body='+encodeURIComponent(b);ok.textContent='Je e-mailprogramma opent met je aanvraag. Opent er niets? Mail dan naar thijs@dijkman.dev.';
   });
 }
 </script>
